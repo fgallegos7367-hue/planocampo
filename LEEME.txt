@@ -1,0 +1,27 @@
+PLANOCAMPO - Guía breve
+
+1. PUBLICAR (una sola vez, desde una PC)
+   GitHub Pages:
+   a) En github.com crea un repositorio público, por ejemplo "planocampo".
+   b) Descomprime planocampo_app.zip y sube TODO su contenido (Add file > Upload files), incluida la carpeta "pdf".
+      index.html debe quedar en la raíz del repositorio.
+   c) Settings > Pages > Branch: main, carpeta /(root) > Save.
+   d) La dirección será https://TU_USUARIO.github.io/planocampo/
+   El repositorio solo contiene el programa. Los planos y datos nunca se suben: quedan en cada teléfono.
+
+2. INSTALAR EN EL TELÉFONO (con internet, la primera vez)
+   iPhone:  abrir la dirección en Safari > Compartir > Agregar a inicio. Abrir siempre desde el ícono.
+   Android: abrir en Chrome > menú > Instalar app (o Agregar a pantalla principal).
+   Aceptar el permiso de ubicación. Luego probar en modo avión antes de salir a campo.
+
+3. EXPORTAR EL PLANO DESDE EL GIS (siempre en WGS84)
+   ArcMap:     File > Export Map > PDF > pestaña Advanced > "Export Map Georeference Information".
+   ArcGIS Pro: Share > Export Layout > PDF > "Export georeference information".
+   QGIS:       Diseño de impresión > Exportar como PDF > "Crear GeoPDF".
+   Shapefile:  comprimir en un .zip los archivos .shp, .shx, .dbf y .prj.
+
+4. ANTES DE CADA SALIDA
+   - Verificar el plano con un punto de coordenada conocida.
+   - Exportar los datos al volver: si se desinstala la app o se borran los datos del navegador, se pierden.
+
+COMPILAR EL CÓDIGO (opcional): npm install && node build.mjs  -> carpeta dist
