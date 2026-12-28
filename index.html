@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="es" class="dark"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>PlanoCampo</title><meta name="description" content="Planos georreferenciados sin internet: ubicación, puntos con foto, recorridos y mediciones.">
-<meta name="theme-color" content="#143c3f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="PlanoCampo">
+<meta name="theme-color" content="#0c1315"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="PlanoCampo">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="app.css"></head>
 <body><div id="map" aria-label="Mapa"></div>
 <div id="top"><div id="rec" hidden></div></div>
 <button id="coord" aria-label="Cambiar banda UTM"><b id="cE">—</b><span id="cI">Buscando GPS…</span></button>
-<button id="gear" class="fab" aria-label="Ajustes"></button><button id="comp" class="fab" aria-label="Brújula y mi ubicación"></button><div id="cross" hidden><svg viewBox="0 0 80 80" aria-hidden="true"><g stroke="#fff" stroke-width="7.500" opacity=".9"><circle cx="40" cy="40" r="23"/><path d="M40 7v21M40 52v21M7 40h21M52 40h21"/></g><g stroke="#14191a"><circle cx="40" cy="40" r="23" stroke-width="3"/><path d="M40 7v21M40 52v21M7 40h21M52 40h21" stroke-width="3.500"/></g><circle cx="40" cy="40" r="2.600" fill="#e8590c" stroke="#fff" stroke-width="1.200"/></svg></div><div id="empty" hidden></div>
+<button id="gear" class="fab" aria-label="Opciones"></button><button id="comp" class="fab" aria-label="Brújula y mi ubicación"></button><div id="cross" hidden><svg viewBox="0 0 80 80" aria-hidden="true"><g stroke="#fff" stroke-width="7.500" opacity=".9"><circle cx="40" cy="40" r="23"/><path d="M40 7v21M40 52v21M7 40h21M52 40h21"/></g><g stroke="#14191a"><circle cx="40" cy="40" r="23" stroke-width="3"/><path d="M40 7v21M40 52v21M7 40h21M52 40h21" stroke-width="3.500"/></g><circle cx="40" cy="40" r="2.600" fill="#e8590c" stroke="#fff" stroke-width="1.200"/></svg></div><div id="empty" hidden></div>
 <div id="side"><button id="zin" class="fab" aria-label="Acercar">+</button><button id="zout" class="fab" aria-label="Alejar">−</button><button id="loc" class="fab" aria-label="Centrar en mi ubicación"></button></div>
 <div id="measure" hidden></div>
 <nav id="bar"></nav><div id="veil" hidden></div><section id="sheet" hidden role="dialog" aria-modal="true"></section><div id="toast" role="status"></div>
